@@ -19,7 +19,7 @@
 <!-- Intro  -->
 <h3 align="center">
         <samp> Hey There!, I am
-                <b><a target="_blank" href="https://masood-tmp.ir">Masoud Talebi</a></b>
+                <b><a target="_blank" href="https://masood-tmp.ir">Masoud </a></b>
         </samp>
 </h3>
 
@@ -28,7 +28,7 @@
   <samp>
     <a href="https://www.google.com/search?q=masood+talebi">「 Google Me 」</a>
     <br>
-    「 I am a full stack web appplication developer 」
+    
     <br>
     <br>
   </samp>
