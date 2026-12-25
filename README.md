@@ -29,8 +29,6 @@
     <a href="https://www.google.com/search?q=masood+talebi">「 Google Me 」</a>
     <br>
     
-    <br>
-    <br>
   </samp>
 </p>
 
